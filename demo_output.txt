@@ -1,0 +1,66 @@
+No usable saved data ([Errno 2] No such file or directory: '/mnt/data/garage_final/data/garage.json'). Starting with empty garage.
+Loading finished.
+
+1. Park a vehicle
+2. Vehicle leaves (prints the fee)
+3. Find a vehicle
+4. Show occupancy
+5. Revenue report
+6. Save and exit
+Choice: Choose a number from 1 to 6.
+
+1. Park a vehicle
+2. Vehicle leaves (prints the fee)
+3. Find a vehicle
+4. Show occupancy
+5. Revenue report
+6. Save and exit
+Choice: 1 Motorcycle / 2 Car / 3 Truck: Plate: Car ABC123 at 1-03 since 2026-12-14 18:40:43.968197
+
+1. Park a vehicle
+2. Vehicle leaves (prints the fee)
+3. Find a vehicle
+4. Show occupancy
+5. Revenue report
+6. Save and exit
+Choice: Plate: Car ABC123 at 1-03 since 2026-12-14 18:40:43.968197
+
+1. Park a vehicle
+2. Vehicle leaves (prints the fee)
+3. Find a vehicle
+4. Show occupancy
+5. Revenue report
+6. Save and exit
+Choice: Level 1:
+  Size 1: 2/2 free
+  Size 2: 1/2 free
+  Size 3: 2/2 free
+Level 2:
+  Size 1: 2/2 free
+  Size 2: 2/2 free
+  Size 3: 2/2 free
+
+1. Park a vehicle
+2. Vehicle leaves (prints the fee)
+3. Find a vehicle
+4. Show occupancy
+5. Revenue report
+6. Save and exit
+Choice: Revenue: EUR 0.00
+ABC123: current unpaid estimate EUR 0.00
+
+1. Park a vehicle
+2. Vehicle leaves (prints the fee)
+3. Find a vehicle
+4. Show occupancy
+5. Revenue report
+6. Save and exit
+Choice: Plate: Fee: EUR 0.00
+
+1. Park a vehicle
+2. Vehicle leaves (prints the fee)
+3. Find a vehicle
+4. Show occupancy
+5. Revenue report
+6. Save and exit
+Choice: Saved. Goodbye!

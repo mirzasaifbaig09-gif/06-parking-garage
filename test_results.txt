@@ -1,0 +1,20 @@
+test_best_fit (test_garage.GarageTests.test_best_fit) ... ok
+test_duplicate_and_missing (test_garage.GarageTests.test_duplicate_and_missing) ... ok
+test_fees (test_garage.GarageTests.test_fees) ... ok
+test_level_priority (test_garage.GarageTests.test_level_priority) ... ok
+test_mixed_estimates (test_garage.GarageTests.test_mixed_estimates) ... ok
+test_protocols (test_garage.GarageTests.test_protocols) ... ok
+test_reports (test_garage.GarageTests.test_reports) ... ok
+test_storage (test_garage.GarageTests.test_storage) ... ok
+test_truck_no_fit (test_garage.GarageTests.test_truck_no_fit) ... ok
+test_validation (test_garage.GarageTests.test_validation) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.003s
+
+OK
+Loading finished.
+No usable saved data (Expecting property name enclosed in double quotes: line 1 column 2 (char 1)). Starting with empty garage.
+Loading finished.
+No usable saved data ([Errno 2] No such file or directory: '/tmp/tmpxww69vhc/data.json'). Starting with empty garage.
+Loading finished.
